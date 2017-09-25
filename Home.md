@@ -6,4 +6,8 @@ ELFs were defined by flow variables in the interest water supply management. The
 * Predicting change in taxa richness in response to flow alteration
 * 
 
-Four ecological limit functions were defined 
+Four ecological limit functions were defined:
+1) Quantile Regression
+2) Piecewise Iteration
+3) Y-maximum
+4) Two-Point
