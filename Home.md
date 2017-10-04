@@ -10,3 +10,7 @@ Four ecological limit functions were defined:
 2) Piecewise Iteration
 3) Y-maximum
 4) Two-Point
+
+## dH ELF Storage Schema
+
+![](https://github.com/HARPgroup/r-dh-ecohydro/blob/master/README_files/dh_elf_storage.png)
