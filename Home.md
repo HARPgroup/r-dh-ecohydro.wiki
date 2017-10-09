@@ -31,7 +31,10 @@ Regression lines of the upper quantile subset and the full data set are also cal
     rf <- summary(regfull)
 ```
 
+### Plotting
 Taxa richness metrics are plotted against flow metrics or drainage area. The x-axis is on a log-scale. The upper quantile subset is in green. The regression line of this subset is in yellow with a 95% confidence interval. The red line is the regression line of all the data points including the upper quantile subset. The black line is a visual reference of the quantile regression line that defines the upper quantile subset. The summary statistics at the bottom of the plots describe the upper quantile subset. 
+
+will insert example plot
 
 ## dH ELF Storage Schema
 
