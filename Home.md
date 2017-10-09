@@ -1,7 +1,7 @@
 # ELF Methods
 
-An ecological limit function (ELF) is a...
-ELFs were defined by flow variables in the interest water supply management. These functions provide a tool for:
+An ecological limit function (ELF) is a function that traces the upper limit of observed taxa richness as drainage area or flow increases. Taxa richness metrics are provided by the Ecological Data Application System (EDAS) and stored in VAHydro.
+ELFs were defined by flow variables or drainage area in the interest water supply management. These functions provide a tool for:
 * Understanding the upper limit of taxa richness in streams across Virginia
 * Predicting maximum change in taxa richness in response to flow depletion at a regionally specific level
 
