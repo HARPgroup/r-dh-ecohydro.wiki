@@ -11,9 +11,12 @@ Four ecological limit functions were defined:
 3) Y-maximum
 4) Two-Point
 
-# Quantile Regression
+## Quantile Regression
 
 The Quantile Regression script extracts and analyze the upper quantile of the data that falls below a user-specified breakpoint. This method serves as way to set a consistent limit on the drainage areas or flows can use the model to predict taxa richness at the state, watershed, or regional level.
+
+### Structure
+Points with x-values greater than or equal to the breakpoint are removed from the dataset. The quantreg package generates coefficients of a quantile regression line. The natural log of each drainage area is multiplied by the slope value and added to the intercept to create a set of y-values that represents the upper limit of the lower quantile of the data. Points above this line are put into an upper quantile subset shown in green. Regression lines of the upper quantile subset and the full data set are also plotted. *** statistics are available for the *** lines. 
 
 
 ## dH ELF Storage Schema
