@@ -18,7 +18,7 @@ The Quantile Regression script extracts and analyze the upper quantile of the da
 ### Structure
 Points with x-values greater than or equal to the breakpoint are removed from the dataset. The quantreg package generates coefficients of a quantile regression line. The natural log of each drainage area is multiplied by the slope value and added to the intercept to create a set of y-values that represents the upper limit of the lower quantile of the data. Points above this line are put into an upper quantile subset shown in green. Regression lines of the upper quantile subset and the full data set are also plotted. *** statistics are available for the *** lines. 
 
-`up90 <- rq(metric_value ~ log(attribute_value),data = data, tau = quantile)`
+`        up90 <- rq(metric_value ~ log(attribute_value),data = data, tau = quantile)`
     `newy <- c(log(data$attribute_value)*coef(up90)[2]+coef(up90)[1])            `
     `upper.quant <- subset(data, data$metric_value > newy)`
 
