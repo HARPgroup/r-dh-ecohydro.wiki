@@ -11,6 +11,11 @@ Four ecological limit functions were defined:
 3) Y-maximum
 4) Two-Point
 
+# Quantile Regression
+
+The Quantile Regression script extracts and analyze the upper quantile of the data that falls below a user-specified breakpoint. This method serves as way to set a consistent limit on the drainage areas or flows can use the model to predict taxa richness at the state, watershed, or regional level.
+
+
 ## dH ELF Storage Schema
 
 ![](https://github.com/HARPgroup/r-dh-ecohydro/blob/master/README_files/dh_elf_storage.png)
