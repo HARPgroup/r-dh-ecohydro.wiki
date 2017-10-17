@@ -1,5 +1,3 @@
-#ELF Method Tutorial
-
 The following tutorial is intended to show users how to use the ELF scripts. Using the provided R-scripts and inputs, users will create four different ELF plots of the total number of taxa of fish by mean annual flow in the Upper Roanoke watershed.
 
 1. Download elf_user_inputs.R, elf_rest_token.R, elf_retrieve_data.R, elf_quantreg.R, elf_pw_it.R, elf_twopoint.R, and elf_ymax.R. Store these scripts in a new folder together. Do not change their names.
