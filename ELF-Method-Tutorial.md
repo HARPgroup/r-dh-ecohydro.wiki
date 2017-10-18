@@ -6,7 +6,7 @@ The following tutorial is intended to show users how to use the ELF scripts. Usi
 
 3. Beginning on line 33 the x_metric(s) can be selected. Selecting multiple x_metrics will result in multiple plots. To include an x_metric remove the # from the beginning of the line. If you are selecting multiple x_metrics, make sure there is a comma after all of the metrics except for the last one. For example, if erom_q0001e_mean and erom_q0001e_aug are selected, there should be a comma after erom_q0001e_mean but the comma should be removed after erom_q0001e_aug. For this tutorial only erom_q0001e_mean should be used. 
 
-4. In line 54 you can specify y_metric. Only one y_metric should be used at a time. A list and description of available y-metrics can be found at https://docs.google.com/spreadsheets/d/1PnxY4Rxfk9hkuaXy7tv8yl-mPyJuHdQhrOUWx_E1Y_w/edit#gid=0. The dh variable key gives the input for the script. For this tutorial use aqbio_nt_total. 
+4. In line 54 you can specify y_metric. Only one y_metric should be used at a time. The dh variable key gives the input for the script. For this tutorial use aqbio_nt_total. 
 
 5. In line 66 you need to specify the ws_ftype. This is the watershed or regional level that will determine how the data is geographically grouped together. For example, selecting nhd_huc6 means ecological data will be grouped together and plotted by the NHD HUC6 the data was recorded in. Select nhd_huc8. 
 
