@@ -5,4 +5,4 @@ This Wiki will house:
 4. 
 
 Topics of Interest
-*[fe_discont|Detecting Discontinuities in flow/area data sets]
+* [Detecting Discontinuities in flow/area data sets](fe_discont)
