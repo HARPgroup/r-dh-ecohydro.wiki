@@ -3,3 +3,6 @@ This Wiki will house:
 2. Explanations of ecological limit function plotting methods 
 3. Descriptions on the VAHydro ELF data structure 
 4. 
+
+Topics of Interest
+*[fe_discont|Detecting Discontinuities in flow/area data sets]
